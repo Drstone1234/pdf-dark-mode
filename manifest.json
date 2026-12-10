@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "PDF Dark Mode",
+  "author": "Camilo Luis",
+  "version": "1.0",
+  "description": "Deixa PDFs com fundo preto e letras brancas.",
+  "permissions": ["activeTab", "scripting"],
+  "action": { "default_title": "PDF Dark Mode", "default_popup": "popup.html" }
+}
