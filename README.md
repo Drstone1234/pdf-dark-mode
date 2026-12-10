@@ -4,9 +4,9 @@ Extensão do Chrome que exibe PDFs com fundo preto e letras brancas, com um cliq
 
 ## Instalação
 
-1. Neste repositório, clique em **Code → Download ZIP**, extraia e localize a pasta `extension`.
+1. Neste repositório, clique em **Code → Download ZIP**, extraia o arquivo e localize a pasta raiz que contém `manifest.json`.
 2. Abra `chrome://extensions` e ative o **Modo do desenvolvedor**.
-3. Clique em **Carregar sem compactação** e selecione a pasta `extension`.
+3. Clique em **Carregar sem compactação** e selecione essa pasta raiz.
 4. Para PDFs locais, ative **Permitir acesso a URLs de arquivo** nos detalhes da extensão.
 
 ## Uso
